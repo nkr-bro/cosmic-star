@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cakkmomfybtky"]
+
+[ext_resource type="Script" uid="uid://cwwkom8mpfug" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://l1syklw5x57f" path="res://New Piskel-5.png" id="1_ig7tw"]
+
+[node name="main" type="Control" unique_id=809746858]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0xm2m")
+
+[node name="NewPiskel5" type="Sprite2D" parent="." unique_id=874265014]
+position = Vector2(243.5, 319.49997)
+scale = Vector2(10.1875, 8.0125)
+texture = ExtResource("1_ig7tw")
+
+[node name="Button" type="Button" parent="." unique_id=1150156072]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 184.0
+offset_right = 401.0
+offset_bottom = 328.0
+theme_override_font_sizes/font_size = 70
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="." unique_id=695327197]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 496.0
+offset_right = 401.0
+offset_bottom = 640.0
+theme_override_font_sizes/font_size = 70
+text = "QUIT"
+
+[node name="Button3" type="Button" parent="." unique_id=729368176]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 344.0
+offset_right = 403.0
+offset_bottom = 488.0
+theme_override_font_sizes/font_size = 70
+text = "LEVELS"
+
+[node name="Label" type="Label" parent="." unique_id=514044937]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 13.0
+offset_right = 476.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 60
+text = "COSMIC STAR
+MAIN MENU 
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

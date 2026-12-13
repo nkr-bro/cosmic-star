@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ph8aaonamfkj"]
+
+[ext_resource type="Texture2D" uid="uid://deb6o6xlr4i1i" path="res://New Piskel-11.png" id="1_f7jab"]
+[ext_resource type="Script" uid="uid://cj0uq8uqyxtha" path="res://bul.gd" id="1_va5hd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bnh22"]
+radius = 4.0
+height = 12.0
+
+[node name="bul" type="Area2D" unique_id=420787464]
+scale = Vector2(0.5, 0.5)
+collision_mask = 2
+script = ExtResource("1_va5hd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1722709735]
+texture = ExtResource("1_f7jab")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1991504092]
+shape = SubResource("CapsuleShape2D_bnh22")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

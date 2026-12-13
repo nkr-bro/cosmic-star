@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b1iw780wbse6c"]
+
+[ext_resource type="Texture2D" uid="uid://d0n6kwyqmct43" path="res://New Piskel-12.png" id="1_dwh1f"]
+[ext_resource type="Script" uid="uid://bv4sxksf3qkw2" path="res://enemy_b.gd" id="1_mkkhe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bnh22"]
+radius = 0.9999999
+
+[node name="enemy_b" type="Area2D" unique_id=223085235]
+script = ExtResource("1_mkkhe")
+
+[node name="NewPiskel12" type="Sprite2D" parent="." unique_id=425338016]
+position = Vector2(-9.536743e-07, 1.9073486e-06)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_dwh1f")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1919335946]
+position = Vector2(-9.536743e-07, 1.9073486e-06)
+scale = Vector2(2.0000002, 1.5999992)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1093790523]
+position = Vector2(4.768371e-07, -1.1920935e-06)
+shape = SubResource("CircleShape2D_bnh22")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

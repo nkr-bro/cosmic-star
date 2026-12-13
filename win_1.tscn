@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bh1ddfqxd05nt"]
+
+[ext_resource type="Script" uid="uid://sf3vfkkm3ol" path="res://win_1.gd" id="1_52o1x"]
+[ext_resource type="Texture2D" uid="uid://l1syklw5x57f" path="res://New Piskel-5.png" id="1_qsrbk"]
+
+[node name="win_1" type="Control" unique_id=163366405]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_52o1x")
+
+[node name="NewPiskel5" type="Sprite2D" parent="." unique_id=605905563]
+position = Vector2(243.00002, 320.5)
+scale = Vector2(10.083334, 8.0125)
+texture = ExtResource("1_qsrbk")
+
+[node name="Label" type="Label" parent="." unique_id=1180671606]
+layout_mode = 0
+offset_right = 469.0
+offset_bottom = 143.0
+theme_override_font_sizes/font_size = 50
+text = "YOU WIN LEVEL 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=871078508]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 263.0
+offset_right = 375.0
+offset_bottom = 385.0
+theme_override_font_sizes/font_size = 40
+text = "NEXT LEVEL"
+
+[node name="Button2" type="Button" parent="." unique_id=1045051602]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 451.0
+offset_right = 377.0
+offset_bottom = 582.0
+theme_override_font_sizes/font_size = 40
+text = "MAIN MENU"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

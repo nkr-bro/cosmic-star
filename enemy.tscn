@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://thkdpask1m4r"]
+
+[ext_resource type="Script" uid="uid://m0l1hi8alpql" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://2415c8unrof5" path="res://New Piskel-8.png" id="1_7k104"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bnh22"]
+radius = 4.0
+height = 8.0
+
+[node name="enemy" type="Area2D" unique_id=216755549]
+collision_layer = 2
+script = ExtResource("1_4gyqm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1192812882]
+shape = SubResource("CapsuleShape2D_bnh22")
+
+[node name="NewPiskel8" type="Sprite2D" parent="." unique_id=464284288]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_7k104")
+
+[node name="a" type="Marker2D" parent="." unique_id=1920363084]
+
+[node name="Timer" type="Timer" parent="." unique_id=2028869575]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

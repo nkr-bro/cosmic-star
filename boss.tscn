@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b5i43yh4lhrti"]
+
+[ext_resource type="Texture2D" uid="uid://c66b8r0vbywmb" path="res://New Piskel-7.png" id="1_0bnu1"]
+[ext_resource type="Script" uid="uid://xlfn6b2chnfw" path="res://boss.gd" id="1_6xxrv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bnh22"]
+radius = 25.019993
+
+[node name="boss" type="Area2D" unique_id=1257500109]
+script = ExtResource("1_6xxrv")
+
+[node name="NewPiskel7" type="Sprite2D" parent="." unique_id=455857755]
+texture = ExtResource("1_0bnu1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2102415534]
+shape = SubResource("CircleShape2D_bnh22")

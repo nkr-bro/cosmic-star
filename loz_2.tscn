@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://d336ckk76w4gy"]
+
+[ext_resource type="Texture2D" uid="uid://l1syklw5x57f" path="res://New Piskel-5.png" id="1_see8w"]
+[ext_resource type="Script" uid="uid://cwe3v6vqaohwe" path="res://loz_2.gd" id="1_u8y61"]
+
+[node name="loz_2" type="Control" unique_id=1046076965]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u8y61")
+
+[node name="NewPiskel5" type="Sprite2D" parent="." unique_id=143015355]
+position = Vector2(246.49997, 322.49997)
+scale = Vector2(10.354166, 7.9625)
+texture = ExtResource("1_see8w")
+
+[node name="Label" type="Label" parent="." unique_id=1538978476]
+layout_mode = 0
+offset_right = 493.0
+offset_bottom = 197.0
+theme_override_font_sizes/font_size = 60
+text = "YOU LOZE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1108617862]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 215.0
+offset_right = 455.0
+offset_bottom = 349.0
+theme_override_font_sizes/font_size = 50
+text = "PLAY AGAIN"
+
+[node name="Button2" type="Button" parent="." unique_id=417498316]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 420.0
+offset_right = 456.0
+offset_bottom = 554.0
+theme_override_font_sizes/font_size = 50
+text = "MAIN MENU"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
